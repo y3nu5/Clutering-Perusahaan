@@ -1,6 +1,6 @@
 <template>
   <div class="container">
-    <h2>Sistem Clustering Kestabilan Perusahaan</h2>
+    <h2>Sistem Clustering Kestabilan Keuangan Perusahaan</h2>
 
     <FileUpload @hasil="data = $event" />
     <CompanyTable :data="data" />
